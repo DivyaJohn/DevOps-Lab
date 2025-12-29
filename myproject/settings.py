@@ -14,7 +14,8 @@ SECRET_KEY = 'django-insecure-local-dev-key-change-in-production'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
+DEBUG = True   # For lab only
 
 
 # Application definition
